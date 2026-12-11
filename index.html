@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote or Joke Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tabs" role="group" aria-label="Choose type">
+  <button id="tabQuote" aria-pressed="true">Quotes</button>
+  <button id="tabJoke" aria-pressed="false">Jokes</button>
+  <button id="tabDaily" aria-pressed="false">Quote of the day</button>
+</div>
+
+<div id="quoteTools">
+  <div class="chips" id="cats" role="group" aria-label="Category"></div>
+  <form id="searchForm">
+    <input id="q" type="text" placeholder="Search by author or keyword" aria-label="Search quotes">
+    <button type="submit">Search</button>
+  </form>
+</div>
+
+<main>
+  <div id="label"></div>
+  <p id="text">Loading...</p>
+  <div id="sub"></div>
+  <div id="punch" hidden></div>
+
+  <div class="actions">
+    <button id="next">New quote</button>
+    <button id="copy" class="ghost">Copy</button>
+    <button id="share" class="ghost" hidden>Share</button>
+  </div>
+  <div class="links" id="shareLinks" hidden>
+    <span>Send via:</span>
+    <a id="lnkWa" target="_blank" rel="noopener">WhatsApp</a>
+    <a id="lnkTg" target="_blank" rel="noopener">Telegram</a>
+    <a id="lnkX" target="_blank" rel="noopener">X</a>
+  </div>
+
+  <div id="status" role="status"></div>
+  <ul id="results"></ul>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
