@@ -2,6 +2,11 @@
 
 Random quotes and jokes web app with API integration. Press a button to get a new quote or joke and copy it in one click.
 
+## Links
+# FIGMA - [Click](https://www.figma.com/design/9xZnoU08bAoi3uS1fdMM5X/qoute?t=bdkJA0oZThKt47jh-1)
+# Google Disk - [Click](https://docs.google.com/presentation/d/15G0jxE9QC8N1akespFHR9DNMfLC86LPA/edit?usp=sharing&ouid=115510020634264926970&rtpof=true&sd=true)
+
+
 ## Features
 1. Quote generation: a random quote with the author from the API
 2. Filter by category: motivation, love, life, success, philosophy (the API has no categories, so each category is a set of keywords searched in the quote text)
